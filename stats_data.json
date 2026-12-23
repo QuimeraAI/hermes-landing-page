@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T03:00:25.511728",
+  "generated_at": "2026-12-23T03:00:54.920742",
   "total_chats": 17,
-  "total_interactions": 390,
+  "total_interactions": 391,
   "total_input_words": 5604,
   "total_output_words": 57923,
   "topic_distribution": {
-    "otro": 190,
+    "otro": 191,
     "saludo": 25,
     "tarot": 131,
     "personalidad": 10,
@@ -72,7 +72,8 @@
     "2026-11-10": 26,
     "2026-11-11": 1,
     "2026-11-12": 1,
-    "2026-11-14": 1
+    "2026-11-14": 1,
+    "2026-12-22": 1
   },
   "interactions_by_month": {
     "2026-05": 206,
@@ -81,10 +82,11 @@
     "2026-08": 13,
     "2026-09": 10,
     "2026-10": 3,
-    "2026-11": 99
+    "2026-11": 99,
+    "2026-12": 1
   },
   "interactions_by_year": {
-    "2026": 390
+    "2026": 391
   },
   "chats_data": [
     {
@@ -181,13 +183,13 @@
     },
     {
       "chat_id": "status@broadcast",
-      "total_interactions": 15,
+      "total_interactions": 16,
       "first_interaction": "2026-06-04T11:26:35.369905",
-      "last_interaction": "2026-11-03T16:20:33.327888",
+      "last_interaction": "2026-12-22T11:59:15.081822",
       "total_input_words": 32,
       "total_output_words": 1379,
       "topics": {
-        "otro": 15
+        "otro": 16
       }
     },
     {
@@ -314,6 +316,6 @@
       }
     }
   ],
-  "avg_input_length": 14.37,
-  "avg_output_length": 148.52
+  "avg_input_length": 14.33,
+  "avg_output_length": 148.14
 }
